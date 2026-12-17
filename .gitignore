@@ -14,4 +14,4 @@ contracts/types/
 .codex/
 .dadieng/
 **/.dadieng/
-config.bat
+.env
